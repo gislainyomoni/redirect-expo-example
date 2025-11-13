@@ -1,0 +1,21 @@
+{
+  "webcredentials": {
+    "apps": [
+      "8GVU58HRV8.com.example.dev",
+      "8GVU58HRV8.com.example.mobile"
+    ]
+  },
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "8GVU58HRV8.com.example.dev",
+          "8GVU58HRV8.com.example.mobile"
+        ],
+        "paths": [
+          "/*"
+        ]
+      }
+    ]
+  }
+}

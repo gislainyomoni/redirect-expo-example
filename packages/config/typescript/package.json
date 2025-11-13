@@ -1,0 +1,13 @@
+{
+  "name": "@example/typescript-config",
+  "version": "1.0.0",
+  "description": "example's configuration",
+  "files": [
+    "base.json"
+  ],
+  "author": "example",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

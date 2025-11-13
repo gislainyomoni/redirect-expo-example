@@ -1,0 +1,29 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.dev",
+      "sha256_cert_fingerprints": [
+        "F8:85:43:2B:79:D0:B8:10:5D:74:49:5D:6F:AD:F8:78:91:87:0B:D4:6E:6F:57:0D:CB:06:D3:F1:B6:32:32:DA"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.mobile",
+      "sha256_cert_fingerprints": [
+        "F8:85:43:2B:79:D0:B8:10:5D:74:49:5D:6F:AD:F8:78:91:87:0B:D4:6E:6F:57:0D:CB:06:D3:F1:B6:32:32:DA",
+        "17:36:6B:BE:1A:2E:F2:18:61:9E:CC:FF:BE:99:4D:61:B3:91:CD:C1:BE:6B:84:54:50:FB:DC:91:D9:7F:74:51"
+      ]
+    }
+  }
+]

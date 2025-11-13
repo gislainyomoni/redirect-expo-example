@@ -1,0 +1,69 @@
+{
+  "Generate component": {
+    "prefix": "grc",
+    "body": [
+      "import { I${1:Component}Props } from './${1:Component}.props'",
+      "",
+      "export const ${1:Component} = (props: I${1:Component}Props) => {",
+      "  return (",
+      "    <>",
+      "      {/* your awesome component */}",
+      "      {/* goes here */}",
+      "    </>",
+      "  )",
+      "}"
+    ],
+    "description": "Generate a component"
+  },
+  "Generate props": {
+    "prefix": "grp",
+    "body": [
+      "export interface I${1:Component}Props extends ${2:props} {",
+      "  // your awesome types",
+      "}"
+    ],
+    "description": "Generate props"
+  },
+  "Generate hook": {
+    "prefix": "grh",
+    "body": [
+      "export const use${1:Component} = (${2:params}: ${3:Type}) => {",
+      "  // your awesome hook",
+      "  return {",
+      "    // your awesome result",
+      "  }",
+      "}"
+    ],
+    "description": "Generate hook"
+  },
+  "Generate test": {
+    "prefix": "grt",
+    "body": [
+      "import { render } from '@testing-library/react-native'",
+      "import { ${1:Component} } from './${1:Component}'",
+      "",
+      "jest.mock('react-native-safe-area-context', () => {",
+      "  const actualSafeAreaContext = jest.requireActual('react-native-safe-area-context');",
+      "  return {",
+      "    ...actualSafeAreaContext,",
+      "    useSafeAreaInsets: () => ({",
+      "      bottom: 16,",
+      "    }),",
+      "  };",
+      "});",
+      "",
+      "describe('${1:Component}', () => {",
+      "  it('renders correctly', async () => {",
+      "    const component = render(",
+      "      <${1:Component}>",
+      "        {/* your awesome test */}",
+      "      </${1:Component}>",
+      "    )",
+      "    expect(component).toMatchSnapshot()",
+      "  })",
+      "})",
+      ""
+    ],
+    "description": "Generate test"
+  }
+}

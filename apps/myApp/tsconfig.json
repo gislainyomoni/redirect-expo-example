@@ -1,0 +1,16 @@
+{
+  "extends": "@example/typescript-config/base.json",
+  "exclude": ["**/assets/*", "**/google-services/*", "**/docs/*", "**/.git/*", "**/node_modules/*"],
+  "include": ["src/**/*", ".expo/types/**/*.ts", "expo-env.d.ts", "nativewind-env.d.ts"],
+  "compilerOptions": {
+    "paths": {
+      "$components/*": ["./src/shared/components/*"],
+      "$infra/*": ["./src/shared/infra/*"],
+      "$types/*": ["./src/shared/types/*"],
+      "$useCases/*": ["./src/useCases/*"],
+      "$shared/*": ["./src/shared/*"],
+      "$app/*": ["./src/app/*"],
+      "expo-agent-force": ["./modules/expo-agent-force"]
+    }
+  }
+}

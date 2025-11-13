@@ -1,0 +1,23 @@
+{
+  "name": "example-monorepo",
+  "private": true,
+  "packageManager": "bun@1.2.7",
+  "workspaces": {
+    "packages": [
+      "apps/*",
+      "packages/*",
+      "packages/config/*",
+      "packages/ui/*",
+      "tools/*"
+    ]
+  },
+  "scripts": {
+    "start": "bun --cwd apps/myApp start -c"
+  },
+  "devDependencies": {
+    "prettier": "3.4.1"
+  },
+  "trustedDependencies": [
+    "@example/myApp"
+  ]
+}

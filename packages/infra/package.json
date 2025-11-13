@@ -1,0 +1,10 @@
+{
+  "name": "@example/infra",
+  "exports": {
+    "./*": "./src/*/index.ts"
+  },
+  "devDependencies": {
+    "@example/eslint-config": "workspace:*",
+    "@example/typescript-config": "workspace:*"
+  }
+}
